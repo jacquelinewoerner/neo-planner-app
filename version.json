@@ -1,0 +1,11 @@
+{
+ "nummer": 4,
+ "huelle": 1,
+ "dateien": {
+  "fonts/outfit-400.woff2": "8eb29aab730e23107cb9c099ce4850130f38a15eafefc1a6fe7319aca1ad9bcc",
+  "fonts/outfit-500.woff2": "f0798defa682f47e41d9eb4c9ce888d951a14308308815bf8c8f0e6e3e472742",
+  "fonts/outfit-600.woff2": "5bfedc3097b26c546d3775726b469eb57011a203329db5223216806669f137b9",
+  "index.html": "5a75bed52cd0e5459d288c0e0d7e70d4c8536891d8b6ee869605680b433696c0",
+  "neo.js": "31f5d03605ed41c54626b3a10c121e70019fedc58d2768335434685286018e53"
+ }
+}
